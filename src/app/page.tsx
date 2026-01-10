@@ -1,5 +1,7 @@
 import Image from "next/image";
-
+<div className="bg-gold text-royal-blue p-10 font-bold text-2xl text-center">
+  SIA Theme Test
+</div>
 export default function Home() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
